@@ -1,0 +1,10 @@
+Studio dei requisiti dell'applicazione
+Progettazione dell'architettura del database
+Implementazione del modulo di autenticazione
+Implementazione sito web servizio
+Creazione dei componenti dell'interfaccia grafica
+Integrazione delle pubblicità
+Scrittura ed esecuzione dei test unitari
+Ottimizzazione delle query e indicizzazione
+Diagramma delle classi UML
+Verifica correttezza del codice
