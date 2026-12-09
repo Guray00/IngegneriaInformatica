@@ -2,6 +2,10 @@
 **Spicuzza Marco Pio \- 654788**\
 **Anno Accademico 2026/2027**
 
+> [!warning]
+> **Nota bene**: questo progetto riporta nella documentazione l'anno accademico 2026-2027, ma questo è riferito all'A.A. di consegna, mentre il progetto segue le specifiche dell'A.A. 2025-2026.
+> *(questo warning è stato inserito solo qui su GitHub)*
+
 # Domande esame orale sul progetto
 ## Quando l’utente prova a connettersi con un numero di porta non valido, non c’è nessun messaggio di errore e si disconnette
 ```console
